@@ -124,6 +124,23 @@ class Translations : LinkedHashMap<String, TranslationEntry>() {
             }
         }
 
+        // Built-in rulesets keep json files under jsons/<name>/, so their optional translations live there too.
+        for (ruleset in RulesetCache.values) {
+            if (ruleset.folderLocation != null || !ruleset.modOptions.isBaseRuleset) continue
+            val builtinTranslationFile = Gdx.files.internal("jsons/${ruleset.name}/translations/$language.properties")
+            if (!builtinTranslationFile.exists()) continue
+            var translationsForMod = modsWithTranslations[ruleset.name]
+            if (translationsForMod == null) {
+                translationsForMod = Translations()
+                modsWithTranslations[ruleset.name] = translationsForMod
+            }
+            try {
+                translationsForMod.createTranslations(language, TranslationFileReader.read(builtinTranslationFile), noDiacritics)
+            } catch (ex: Exception) {
+                Log.error("Exception reading translations for ${ruleset.name} $language", ex)
+            }
+        }
+
         createTranslations(language, languageTranslations, noDiacritics)
 
         debug("Loading translation file for %s - %sms", language, System.currentTimeMillis() - translationStart)

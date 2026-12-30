@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Reputation Hub",
+        "friendBonusUniques": ["[+2 Culture]"],
+        "allyBonusUniques": ["[+4 Culture]"],
+        "color": [139, 96, 255]
+    },
+    {
+        "name": "Foot Traffic",
+        "friendBonusUniques": ["[+2 Food] [in capital]"],
+        "allyBonusUniques": ["[+2 Food] [in capital]", "[+1 Food] [in all cities]"],
+        "uniques": ["Start bias [Coast]"],
+        "color": [56, 255, 112]
+    },
+    {
+        "name": "Trade Partner",
+        "friendBonusUniques": ["[+2 Happiness]"],
+        "allyBonusUniques": ["[+3 Happiness]", "[+2 Gold]"],
+        "color": [255, 216, 0]
+    },
+    {
+        "name": "Enforcer",
+        "friendBonusUniques": ["Provides [{non-[Scout]} {Military} {Land}] units every ≈[20] turns"],
+        "allyBonusUniques": ["Provides [{non-[Scout]} {Military} {Land}] units every ≈[17] turns"],
+        "color": [255, 0, 0]
+    }
+]

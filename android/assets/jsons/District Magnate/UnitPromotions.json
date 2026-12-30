@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Heal Instantly",
+        "uniques": ["[This Unit] heals [50] HP", "Doing so will consume this opportunity to choose a Promotion"],
+        "unitTypes": ["Sword", "Archery", "Mounted", "Scout", "Melee Water"],
+        "innerColor": [195, 53, 43],
+        "outerColor": [253, 236, 234]
+    },
+    {
+        "name": "Street Smarts",
+        "uniques": ["[+15]% Strength <when fighting in [Open terrain] tiles>"],
+        "unitTypes": ["Sword", "Mounted", "Scout"]
+    },
+    {
+        "name": "Hard Bargain",
+        "prerequisites": ["Street Smarts"],
+        "uniques": ["[+15]% Strength <when attacking>"],
+        "unitTypes": ["Sword", "Mounted"]
+    },
+    {
+        "name": "Campaign Push",
+        "uniques": ["[+1] Range"],
+        "unitTypes": ["Archery"]
+    },
+    {
+        "name": "Ignore terrain cost",
+        "uniques": ["Ignores terrain cost"]
+    },
+    {
+        "name": "Unable to pillage tiles",
+        "uniques": ["Unable to pillage tiles"]
+    },
+    {
+        "name": "Rejuvenation",
+        "uniques": ["All healing effects doubled"]
+    }
+]

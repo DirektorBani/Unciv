@@ -1,0 +1,73 @@
+[
+    {
+        "name": "Foot Traffic",
+        "resourceType": "Bonus",
+        "terrainsCanBeFoundOn": ["Grassland", "Plains"],
+        "gold": 1,
+        "improvement": "Kiosk",
+        "improvementStats": {"gold": 1},
+        "uniques": ["Generated on every [12] tiles <in [{Featureless} {Grassland}] tiles>",
+            "Generated on every [14] tiles <in [{Featureless} {Plains}] tiles>"]
+    },
+    {
+        "name": "Sheep",
+        "resourceType": "Bonus",
+        "terrainsCanBeFoundOn": ["Hill"],
+        "food": 1,
+        "improvement": "Street Front",
+        "improvementStats": {"food": 1},
+        "uniques": ["Generated on every [13] tiles <in [Hill] tiles> <in tiles without [Forest]> <in tiles without [Jungle]>"]
+    },
+    {
+        "name": "Cheap Rent",
+        "resourceType": "Bonus",
+        "terrainsCanBeFoundOn": ["Tundra", "Snow"],
+        "food": 1,
+        "improvement": "Street Front",
+        "improvementStats": {"food": 1},
+        "uniques": ["Generated on every [14] tiles <in [Tundra] tiles>",
+            "Generated on every [16] tiles <in [Snow] tiles>"]
+    },
+    {
+        "name": "Loading Dock",
+        "resourceType": "Bonus",
+        "terrainsCanBeFoundOn": ["Coast"],
+        "production": 1,
+        "improvement": "Pier",
+        "improvementStats": {"gold": 1},
+        "uniques": ["Generated on every [16] tiles <in [Coast] tiles>"]
+    },
+    {
+        "name": "Warehouse Lots",
+        "resourceType": "Strategic",
+        "revealedBy": "Logistics",
+        "terrainsCanBeFoundOn": ["Desert", "Hill", "Plains"],
+        "improvement": "Depot",
+        "improvementStats": {"production": 1},
+        "uniques": ["Generated on every [18] tiles <in [Desert] tiles>",
+            "Generated on every [20] tiles <in [Hill] tiles>",
+            "Guaranteed with Strategic Balance resource option"]
+    },
+    {
+        "name": "Premium Clients",
+        "resourceType": "Luxury",
+        "terrainsCanBeFoundOn": ["Plains", "Grassland", "Hill"],
+        "gold": 2,
+        "improvement": "Showroom",
+        "improvementStats": {"gold": 1},
+        "uniques": ["Generated with weight [30] <in [Plains] Regions>",
+            "Generated with weight [20] <in [Grassland] Regions>",
+            "Generated with weight [15] <in [Hill] Regions>"]
+    },
+    {
+        "name": "Nightlife",
+        "resourceType": "Luxury",
+        "terrainsCanBeFoundOn": ["Plains", "Coast"],
+        "gold": 1,
+        "culture": 1,
+        "improvement": "Showroom",
+        "improvementStats": {"culture": 1},
+        "uniques": ["Generated with weight [25] <in [Plains] Regions>",
+            "Generated with weight [20] <in [Forest] Regions>"]
+    }
+]
