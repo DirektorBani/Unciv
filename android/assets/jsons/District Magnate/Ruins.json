@@ -1,0 +1,58 @@
+[
+    {
+        "name": "found a forgotten ledger",
+        "notification": "You found a forgotten ledger in an empty lot! (+20 reputation)",
+        "uniques": ["Gain [20] [Culture] <(modified by game speed)>"],
+        "color": "#cf8ff7"
+    },
+    {
+        "name": "staff looking for work",
+        "notification": "A [Worker] has joined us!",
+        "uniques": ["Free [Worker] found in the ruins", "Unavailable <on [Prince] difficulty or higher>"],
+        "excludedDifficulties": ["Prince", "King", "Emperor", "Immortal", "Deity"]
+    },
+    {
+        "name": "partners ready to open a branch",
+        "notification": "A [Settler] has joined us!",
+        "uniques": ["Free [Settler] found in the ruins", "Unavailable <on [Prince] difficulty or higher>"],
+        "excludedDifficulties": ["Warlord", "Prince", "King", "Emperor", "Immortal", "Deity"]
+    },
+    {
+        "name": "street crew shares tactics",
+        "notification": "A local crew showed your agent a few tricks!",
+        "uniques": ["[This Unit] gains [10] XP", "Only available <after turn number [10]>"]
+    },
+    {
+        "name": "new regulars",
+        "notification": "New regulars joined [cityName].",
+        "uniques": ["[+1] population in a random city"],
+        "color": "#81c784"
+    },
+    {
+        "name": "cash box",
+        "notification": "",
+        "uniques": ["Gain [50]-[100] [Gold] <(modified by game speed)>"],
+        "color": "#ffeb7f"
+    },
+    {
+        "name": "old training notes",
+        "notification": "You found old training notes for [techName]!",
+        "uniques": ["[1] free random researchable Tech(s) from the [School years]"],
+        "color": "#7f7fff"
+    },
+    {
+        "name": "better kit for your agent",
+        "notification": "Your agent found better kit in the empty lot!",
+        "uniques": ["[This Unit] upgrades for free including special upgrades"]
+    },
+    {
+        "name": "rival hideouts spotted",
+        "notification": "You found notes on nearby rival hideouts!",
+        "uniques": ["Reveal up to [All] [Barbarian encampment] within a [10] tile radius"]
+    },
+    {
+        "name": "hand-drawn district map",
+        "notification": "You found a hand-drawn map of nearby streets!",
+        "uniques": ["From a randomly chosen tile [4] tiles away from the ruins, reveal tiles up to [4] tiles away with [80]% chance"]
+    }
+]

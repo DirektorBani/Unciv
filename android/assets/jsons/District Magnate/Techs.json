@@ -1,0 +1,192 @@
+[
+    {
+        "columnNumber": 0,
+        "era": "School years",
+        "techCost": 18,
+        "buildingCost": 30,
+        "wonderCost": 120,
+        "techs": [
+            {
+                "name": "Street Smarts",
+                "row": 5,
+                "uniques": ["Starting tech"],
+                "quote": "The first lesson is knowing which corner actually has customers."
+            }
+        ]
+    },
+    {
+        "columnNumber": 1,
+        "era": "School years",
+        "techCost": 28,
+        "buildingCost": 40,
+        "wonderCost": 140,
+        "techs": [
+            {
+                "name": "Bookkeeping",
+                "row": 3,
+                "prerequisites": ["Street Smarts"],
+                "quote": "If it is not written down, it did not happen."
+            },
+            {
+                "name": "Customer Service",
+                "row": 7,
+                "prerequisites": ["Street Smarts"],
+                "quote": "A returning customer is cheaper than a new advert."
+            }
+        ]
+    },
+    {
+        "columnNumber": 2,
+        "era": "School years",
+        "techCost": 40,
+        "buildingCost": 50,
+        "wonderCost": 160,
+        "techs": [
+            {
+                "name": "Basic Marketing",
+                "row": 5,
+                "prerequisites": ["Bookkeeping", "Customer Service"],
+                "quote": "A handwritten sign still counts as a campaign."
+            }
+        ]
+    },
+    {
+        "columnNumber": 3,
+        "era": "University",
+        "techCost": 55,
+        "buildingCost": 65,
+        "wonderCost": 190,
+        "techs": [
+            {
+                "name": "Accounting",
+                "row": 2,
+                "prerequisites": ["Basic Marketing"],
+                "quote": "Cash flow is the pulse of a small firm."
+            },
+            {
+                "name": "Contract Law",
+                "row": 5,
+                "prerequisites": ["Basic Marketing"],
+                "quote": "A handshake is not a lease."
+            },
+            {
+                "name": "Networking",
+                "row": 8,
+                "prerequisites": ["Basic Marketing"],
+                "quote": "The useful people are rarely on the official list."
+            }
+        ]
+    },
+    {
+        "columnNumber": 4,
+        "era": "University",
+        "techCost": 75,
+        "buildingCost": 80,
+        "wonderCost": 220,
+        "techs": [
+            {
+                "name": "Branding",
+                "row": 3,
+                "prerequisites": ["Accounting", "Networking"],
+                "quote": "People buy the name before they buy the goods."
+            },
+            {
+                "name": "Logistics",
+                "row": 7,
+                "prerequisites": ["Accounting", "Contract Law"],
+                "uniques": ["Enables embarkation for land units"],
+                "quote": "Empty shelves are a louder advert than any poster."
+            }
+        ]
+    },
+    {
+        "columnNumber": 5,
+        "era": "Career",
+        "techCost": 100,
+        "buildingCost": 100,
+        "wonderCost": 260,
+        "techs": [
+            {
+                "name": "Franchising",
+                "row": 2,
+                "prerequisites": ["Branding"],
+                "quote": "The second branch is where a stall becomes a firm."
+            },
+            {
+                "name": "Digital Ads",
+                "row": 5,
+                "prerequisites": ["Branding"],
+                "quote": "The street still matters, but the feed decides who walks it."
+            },
+            {
+                "name": "HR Management",
+                "row": 8,
+                "prerequisites": ["Logistics"],
+                "quote": "Staff who stay are cheaper than staff who are replaced."
+            }
+        ]
+    },
+    {
+        "columnNumber": 6,
+        "era": "Career",
+        "techCost": 130,
+        "buildingCost": 120,
+        "wonderCost": 300,
+        "techs": [
+            {
+                "name": "Supply Chain",
+                "row": 4,
+                "prerequisites": ["HR Management"],
+                "quote": "Own the route and the shop owns the week."
+            },
+            {
+                "name": "Negotiation",
+                "row": 7,
+                "prerequisites": ["Contract Law", "Digital Ads"],
+                "quote": "The best takeover is the one the other side calls a partnership."
+            }
+        ]
+    },
+    {
+        "columnNumber": 7,
+        "era": "Empire",
+        "techCost": 170,
+        "buildingCost": 150,
+        "wonderCost": 360,
+        "techs": [
+            {
+                "name": "Holding Company",
+                "row": 3,
+                "prerequisites": ["Franchising", "Supply Chain"],
+                "quote": "When the branches have branches, you need a holding company."
+            },
+            {
+                "name": "Market Dominance",
+                "row": 6,
+                "prerequisites": ["Negotiation"],
+                "quote": "Share is not a trophy. It is rent paid by everyone else."
+            }
+        ]
+    },
+    {
+        "columnNumber": 8,
+        "era": "Empire",
+        "techCost": 210,
+        "buildingCost": 180,
+        "wonderCost": 420,
+        "techs": [
+            {
+                "name": "City Hall Ties",
+                "row": 4,
+                "prerequisites": ["Holding Company", "Market Dominance"],
+                "quote": "Permits move faster when someone downtown knows your name."
+            },
+            {
+                "name": "Legacy Brand",
+                "row": 7,
+                "prerequisites": ["Market Dominance"],
+                "quote": "A district remembers who was there when the street was still cheap."
+            }
+        ]
+    }
+]

@@ -1,0 +1,113 @@
+[
+    {
+        "name": "Palace",
+        "isNationalWonder": true,
+        "production": 2,
+        "science": 2,
+        "gold": 3,
+        "culture": 1,
+        "cityStrength": 3,
+        "cost": 0,
+        "uniques": ["Indicates the capital city"]
+    },
+    {
+        "name": "Street Stall",
+        "gold": 2,
+        "food": 1,
+        "cost": 25,
+        "maintenance": 0,
+        "uniques": ["Destroyed when the city is captured"]
+    },
+    {
+        "name": "Billboard",
+        "culture": 2,
+        "cost": 30,
+        "maintenance": 1,
+        "uniques": ["Destroyed when the city is captured"]
+    },
+    {
+        "name": "Cafe",
+        "gold": 2,
+        "culture": 1,
+        "food": 1,
+        "cost": 45,
+        "maintenance": 1,
+        "requiredTech": "Customer Service"
+    },
+    {
+        "name": "Corner Shop",
+        "gold": 3,
+        "production": 1,
+        "cost": 50,
+        "maintenance": 1,
+        "requiredTech": "Bookkeeping"
+    },
+    {
+        "name": "Night School",
+        "science": 2,
+        "cost": 50,
+        "maintenance": 1,
+        "requiredTech": "Bookkeeping",
+        "specialistSlots": {"Analyst": 1}
+    },
+    {
+        "name": "Workshop",
+        "production": 3,
+        "cost": 60,
+        "maintenance": 1,
+        "requiredTech": "Accounting"
+    },
+    {
+        "name": "Restaurant",
+        "gold": 3,
+        "food": 2,
+        "culture": 1,
+        "cost": 70,
+        "maintenance": 2,
+        "requiredTech": "Branding",
+        "specialistSlots": {"Publicist": 1}
+    },
+    {
+        "name": "Office",
+        "gold": 2,
+        "science": 2,
+        "cost": 80,
+        "maintenance": 2,
+        "requiredTech": "Contract Law",
+        "specialistSlots": {"Broker": 1}
+    },
+    {
+        "name": "Warehouse",
+        "production": 2,
+        "gold": 2,
+        "cost": 75,
+        "maintenance": 1,
+        "requiredTech": "Logistics"
+    },
+    {
+        "name": "Bank",
+        "gold": 4,
+        "cost": 90,
+        "maintenance": 2,
+        "requiredTech": "Negotiation",
+        "percentStatBonus": {"gold": 25},
+        "specialistSlots": {"Broker": 1}
+    },
+    {
+        "name": "Headquarters Annex",
+        "science": 3,
+        "gold": 3,
+        "culture": 2,
+        "isNationalWonder": true,
+        "cost": 120,
+        "requiredTech": "Holding Company"
+    },
+    {
+        "name": "District Landmark",
+        "culture": 6,
+        "gold": 2,
+        "isWonder": true,
+        "requiredTech": "Legacy Brand",
+        "quote": "A sign everyone in the district can point to without being told the address."
+    }
+]

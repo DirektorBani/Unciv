@@ -29,7 +29,7 @@ import org.mockito.Mockito.`when`
 class GreatPersonSelectionTest {
     @Test
     fun `normal choice grants the civilization equivalent in both base rulesets`() {
-        for (baseRuleset in BaseRuleset.entries) {
+        for (baseRuleset in listOf(BaseRuleset.Civ_V_Vanilla, BaseRuleset.Civ_V_GnK)) {
             val scenario = createScenario(baseRuleset, "Mongolia")
             val manager = scenario.civ.greatPeople
             manager.freeGreatPeople = 1
@@ -277,6 +277,7 @@ class GreatPersonSelectionTest {
         val ruleset = when (baseRuleset) {
             BaseRuleset.Civ_V_GnK -> game.ruleset
             BaseRuleset.Civ_V_Vanilla -> RulesetCache[baseRuleset.fullName]!!.clone()
+            BaseRuleset.District_Magnate -> RulesetCache[baseRuleset.fullName]!!.clone()
         }
 
         game.gameInfo.ruleset = ruleset

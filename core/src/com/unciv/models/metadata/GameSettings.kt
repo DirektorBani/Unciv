@@ -374,8 +374,9 @@ class GameSettings {
             fun guess(): ScreenSize {
                 val mode = Gdx.graphics.displayMode
                 val shorterSideInches = minOf(mode.width / Gdx.graphics.ppiX, mode.height / Gdx.graphics.ppiY)
-                // On desktop you use a mouse pointer, on phones you use your fat fingers
-                val unitsPerInch = if (Gdx.app.type != ApplicationType.Desktop) 230f else 100f
+                // On desktop you use a mouse pointer, on phones you use your fat fingers.
+                // A lower units-per-inch target yields a smaller virtual stage and therefore larger UI.
+                val unitsPerInch = if (Gdx.app.type != ApplicationType.Desktop) 170f else 100f
                 val targetVirtualHeight = shorterSideInches * unitsPerInch
                 return entries.filter { it != Auto }.minBy { abs(it.virtualHeight - targetVirtualHeight) }
             }

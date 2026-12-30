@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Capital",
+        "victoryScreenHeader": "Amass 5000 capital to own the district!",
+        "milestones": ["Have at least [5000] [Gold]"],
+        "victoryString": "Your books are unmatched. The district answers to your capital, and every stall, cafe and office knows who writes the checks.",
+        "defeatString": "The cash ran out. Rival owners bought the streets you started on, but a new stall can still open tomorrow."
+    },
+    {
+        "name": "Market Share",
+        "victoryScreenHeader": "Control more branches than every rival!",
+        "milestones": ["Have at least [4] [Cities]", "Have more [Cities] than each player's [Cities]"],
+        "victoryString": "Your branches cover the map. Foot traffic, rent and neighbours all feed one network, and the district is yours.",
+        "defeatString": "Other owners opened more doors than you. The neighbourhood still remembers the first stall, even if the signs changed."
+    },
+    {
+        "name": "Reputation",
+        "victoryScreenHeader": "Reach 1500 reputation to become the district's name!",
+        "milestones": ["Have at least [1500] [Culture]"],
+        "victoryString": "People trust your name more than any contract. Reputation, not just money, made you the magnate of the district.",
+        "defeatString": "The neighbourhood stopped talking about you. Without a name, even a full till is just another shop."
+    },
+    {
+        "name": "Takeover",
+        "victoryScreenHeader": "Take over every rival headquarters!",
+        "milestones": ["Capture all capitals"],
+        "victoryString": "Every rival headquarters now flies your sign. Deals, lawyers and pressure did what polite competition could not.",
+        "defeatString": "Your headquarters was taken. The staff will remember who signed their first pay slip."
+    },
+    {
+        "name": "Time",
+        "hiddenInVictoryScreen": true,
+        "milestones": ["Have highest score after max turns"],
+        "victoryString": "After decades on these streets, your score stands above every rival. The district kept the books, and you came out ahead.",
+        "defeatString": "The years ran out. Someone else closed the books with a better score."
+    }
+]

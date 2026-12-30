@@ -48,6 +48,11 @@ open class AndroidLauncher : AndroidApplication() {
         UncivFiles.preferExternalStorage = true
 
         val settings = UncivFiles.getSettingsForPlatformLaunchers(filesDir.path)
+        if (settings.isFreshlyCreated) {
+            // Phone players reported tiny default fonts; start larger and still allow Options overrides.
+            settings.fontSizeMultiplier = 1.25f
+            settings.screenSize = com.unciv.models.metadata.GameSettings.ScreenSize.Auto
+        }
         val config = AndroidApplicationConfiguration().apply { useImmersiveMode = settings.androidHideSystemUi }
 
         // Setup orientation

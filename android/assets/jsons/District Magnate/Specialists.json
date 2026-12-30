@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Analyst",
+        "science": 3,
+        "color": [0, 0, 255]
+    },
+    {
+        "name": "Broker",
+        "gold": 3,
+        "color": [255, 215, 0]
+    },
+    {
+        "name": "Publicist",
+        "culture": 2,
+        "color": [160, 32, 240]
+    }
+]

@@ -1,0 +1,101 @@
+[
+    {
+        "name": "Local Roots",
+        "era": "School years",
+        "priorities": {
+            "Neutral": 5,
+            "Reputation": 10,
+            "Market Share": 6,
+            "Capital": 2,
+            "Takeover": 0
+        },
+        "uniques": [
+            "[+2 Culture] [in capital]",
+            "[-15]% Culture cost of natural border growth [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Corner Regulars",
+                "uniques": ["[+1 Food] [in all cities]"],
+                "row": 1,
+                "column": 1
+            },
+            {
+                "name": "Word of Mouth",
+                "uniques": ["[+1 Culture] [in all cities]"],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Family Staff",
+                "uniques": ["[+1 Happiness] [in all cities]"],
+                "row": 3,
+                "column": 2,
+                "requires": ["Corner Regulars"]
+            },
+            {
+                "name": "Neighbourhood Name",
+                "uniques": ["[+2 Culture] [in capital]", "[+1 Gold] [in capital]"],
+                "row": 3,
+                "column": 4,
+                "requires": ["Word of Mouth"]
+            },
+            {
+                "name": "Local Roots Complete",
+                "uniques": ["[+10]% [Culture] [in all cities]"],
+                "row": 5,
+                "column": 2,
+                "requires": ["Family Staff", "Neighbourhood Name"]
+            }
+        ]
+    },
+    {
+        "name": "Sharp Deals",
+        "era": "University",
+        "priorities": {
+            "Neutral": 5,
+            "Capital": 10,
+            "Takeover": 8,
+            "Market Share": 6,
+            "Reputation": 2
+        },
+        "uniques": [
+            "[+2 Gold] [in capital]"
+        ],
+        "policies": [
+            {
+                "name": "Bulk Buying",
+                "uniques": ["[+1 Production] [in all cities]"],
+                "row": 1,
+                "column": 1
+            },
+            {
+                "name": "Quiet Partners",
+                "uniques": ["[+1 Gold] [in all cities]"],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Hostile Bid",
+                "uniques": ["[+15]% Strength <for [All] units> <when attacking>"],
+                "row": 3,
+                "column": 2,
+                "requires": ["Bulk Buying"]
+            },
+            {
+                "name": "Holding Cash",
+                "uniques": ["[+10]% [Gold] [in all cities]"],
+                "row": 3,
+                "column": 4,
+                "requires": ["Quiet Partners"]
+            },
+            {
+                "name": "Sharp Deals Complete",
+                "uniques": ["[+1 Gold] [in all cities]", "[+1 Production] [in capital]"],
+                "row": 5,
+                "column": 2,
+                "requires": ["Hostile Bid", "Holding Cash"]
+            }
+        ]
+    }
+]
